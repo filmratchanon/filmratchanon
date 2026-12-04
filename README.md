@@ -3,7 +3,7 @@
 **May 2026 – Present**  
 Public Health Division, Kamphaeng Phet
 
-- Reverse-engineered 2,000+ MySQL database tables using Python without existing database documentation.
+- Reverse-engineered 2,000+ MySQL database tables using Python without data documentation.
 - Optimized SQL queries to extract patient data from the Health Data Center (HDC) across 93 Subdistrict Hospitals.
 - Developed the Public Health Division website using Next.js and TypeScript with a $0 budget.
 
