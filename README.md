@@ -1,5 +1,5 @@
 [![MOPH Open Data API](https://img.shields.io/badge/MOPH-Open_Data_API-0078D4?style=for-the-badge&labelColor=003B70)](https://opendata.moph.go.th/)
-[![HOSxP](https://img.shields.io/badge/HOSxP-Hospital_Information_System-16A34A?style=for-the-badge&labelColor=14532D)](https://hosxp.net/)
+[![HOSxP](https://img.shields.io/badge/HOSxP-Hospital_Information_System-F97316?style=for-the-badge&labelColor=7C2D12)](https://hosxp.net/)
 [![Python](https://img.shields.io/badge/Python-Data_Processing-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![SQL](https://img.shields.io/badge/SQL-Database_Querying-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-Dashboard_Development-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
