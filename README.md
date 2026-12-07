@@ -1,19 +1,5 @@
-#### Technical Lead
-
-**May 2026 – Present**  
-Public Health Division, Kamphaeng Phet
-
-- Coordinated with hospital directors to secure HDC and e-LAAS data access within 5 minutes.
-- Translated Director requirements into a dashboard using MOPH Open Data API within 24 hours.
-- Analyzed Data Reliability for 514,684 Patients Across 93 Subdistrict Health Promoting Hospitals.
-- Reduced exam result lookup time by ~90% across 30+ Microsoft Excel sheets using Python.
-
-#### Data Engineer
-
-**Mar 2025 – Apr 2026**  
-Kamphaeng Phet Community Hospital
-
-- Reverse-engineered 2,000+ HOSxP database tables using SQL without a data dictionary.
-- Built ETL pipelines using SQL to migrate 13,338 records from HOSxP to MOPH Cloud.
-- Reduced SQL query time from 24+ hours to 30 minutes using 6 MySQL table joins.
-- Developed a ฿0 budget Telemedicine Registration System adopted by a Mayor using Next.js.
+[![MOPH Open Data API](https://img.shields.io/badge/MOPH-Open_Data_API-0078D4?style=for-the-badge&labelColor=003B70)](https://opendata.moph.go.th/)
+[![HOSxP](https://img.shields.io/badge/HOSxP-Hospital_Information_System-16A34A?style=for-the-badge&labelColor=14532D)](https://hosxp.net/)
+[![Python](https://img.shields.io/badge/Python-Data_Processing-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![SQL](https://img.shields.io/badge/SQL-Database_Querying-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-Dashboard_Development-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
