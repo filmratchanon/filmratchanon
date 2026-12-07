@@ -3,10 +3,10 @@
 **May 2026 – Present**  
 Public Health Division, Kamphaeng Phet
 
-- Invited by the Public Health Director to oversee HOSxP across 93 hospitals.
 - Coordinated with hospital directors to secure HDC and e-LAAS data access within 5 minutes.
-- Optimized SQL queries to extract data for 514,684 patients from HDC across 93 hospitals.
-- Delivered a ฿0 budget dashboard using MOPH Open Data API, Python, and Next.js.
+- Translated Director requirements into a dashboard using MOPH Open Data API within 24 hours.
+- Analyzed Data Reliability for 514,684 Patients Across 93 Subdistrict Health Promoting Hospitals.
+- Reduced exam result lookup time by ~90% across 30+ Microsoft Excel sheets using Python.
 
 #### Data Engineer
 
